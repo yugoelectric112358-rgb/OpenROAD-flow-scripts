@@ -6,5 +6,5 @@
 	url = ../OpenROAD.git
 [submodule "tools/YAP"]
 	path = tools/YAP
-	url = https://github.com/The-OpenROAD-Project/YAP.git
+	url = https://github.com/yugoelectric112358-rgb/YAP.git
 	branch = yap-stack
